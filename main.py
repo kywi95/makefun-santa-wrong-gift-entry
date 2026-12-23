@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Sorry, that gift was meant for someone with your exact name and worse luck."
+ENTRY = "That gift was for the you who behaved in January; December you surprised me."
 
 os.makedirs("output", exist_ok=True)
 with open("output/entry.txt", "w", encoding="utf-8") as f:
